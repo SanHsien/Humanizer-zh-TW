@@ -1,5 +1,9 @@
 # Humanizer-zh-TW：中文文字潤飾 Skill（繁體中文版）
 
+**繁體中文** · [English Summary](README.en.md)
+
+> 本倉庫 fork 自 [`kevintsai1202/Humanizer-zh-TW`](https://github.com/kevintsai1202/Humanizer-zh-TW)（MIT License），保留上游全文與 Git 歷史。維護差異見 [`FORK.md`](FORK.md)、[`docs/DIVERGENCE.md`](docs/DIVERGENCE.md) 與 [`REVIEW.md`](REVIEW.md)。本 fork 預設不自動啟用 `text-watermark-cleaner-zh-tw/` 子技能。
+
 > **聲明：**
 >
 > - 本專案由 [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) 繁體化而來，目前同步至其 2026-09-23 修訂

@@ -1,0 +1,9 @@
+{
+  "repo": "https://github.com/kevintsai1202/Humanizer-zh-TW.git",
+  "branch": "main",
+  "reviewed_through": "51d4c48f9469ac35d30d9aae35bb82690c9593f9",
+  "reviewed_date": "2026-12-30",
+  "reviewed_pr_through": 2,
+  "reviewed_issue_through": 2,
+  "decision_log": "docs/DECISIONS.md"
+}

@@ -463,4 +463,4 @@ metadata:
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop)：簡潔表達、編輯檢查與品質評分的參考來源。
 - [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)：原專案的觀察來源，不作為作者身分判斷或偵測準確率的保證。
 
-若需清理文字型浮水印，請使用同 repo 的 [`text-watermark-cleaner-zh-tw`](../text-watermark-cleaner-zh-tw/SKILL.md)。該 skill 會分開處理 Layer A 不可見字元與 Layer B 統計式改寫，並明確報告哪些結果可驗證、哪些只是 best-effort。
+若需清理文字型浮水印，請使用同 repo 的 [`text-watermark-cleaner-zh-tw`](text-watermark-cleaner-zh-tw/SKILL.md)。該 skill 會分開處理 Layer A 不可見字元與 Layer B 統計式改寫，並明確報告哪些結果可驗證、哪些只是 best-effort。
