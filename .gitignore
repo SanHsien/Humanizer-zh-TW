@@ -18,3 +18,9 @@ __pycache__/
 *.py[cod]
 upstream-review-report.md
 dependency-freshness-report.md
+!docs/
+docs/*
+!docs/DECISIONS.md
+!docs/DEVELOPMENT.md
+!docs/DIVERGENCE.md
+!docs/UPSTREAM.md
